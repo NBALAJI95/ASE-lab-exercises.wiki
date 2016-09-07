@@ -1,6 +1,6 @@
 LAB ASSIGNMENT 2 
 
-1. WIRE FRAMES
+WIRE FRAMES
 
 
 [Login page1](https://drive.google.com/open?id=0B3soYL7hhn_XQ0pST3ViSlpkN1U)
@@ -12,7 +12,7 @@ LAB ASSIGNMENT 2
 [Registration page](https://drive.google.com/open?id=0B3soYL7hhn_XakJLSkl0YVNRUmM)
 
 
-2. Registration (Stored in local storage)
+Registration (Stored in local storage)
 
 
 [Before register](https://drive.google.com/open?id=0B3soYL7hhn_XZzBJUXEtbGdKcGs)
@@ -21,7 +21,7 @@ LAB ASSIGNMENT 2
 [After Register](https://drive.google.com/open?id=0B3soYL7hhn_XekNFVDYyQzhBVU0)
 
 
-3. Maps and weather
+Maps and weather
 
 
 [Direction with auto complete](https://drive.google.com/open?id=0B3soYL7hhn_XYkdQNFNFYUlHX3c)
@@ -33,7 +33,7 @@ LAB ASSIGNMENT 2
 [Weather](https://drive.google.com/open?id=0B3soYL7hhn_XRHh4MGwyM1NkN00)
 
 
-4. JS Lint
+JS Lint
 
 
 [JS Lint](https://drive.google.com/open?id=0B3soYL7hhn_XbHNxSi1iaEg2TUE)
