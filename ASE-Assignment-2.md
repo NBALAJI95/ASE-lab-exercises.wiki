@@ -2,14 +2,11 @@ LAB ASSIGNMENT 2
 
 WIRE FRAMES
 
+![login1](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/login1.jpg)
 
-[Login page1](https://drive.google.com/open?id=0B3soYL7hhn_XQ0pST3ViSlpkN1U)
+![login2](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/login2.jpg)
 
-
-[Login page2](https://drive.google.com/open?id=0B3soYL7hhn_XUUZabk9CUTVKaXc)
-
-
-[Registration page](https://drive.google.com/open?id=0B3soYL7hhn_XakJLSkl0YVNRUmM)
+![Register](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/login3.jpg)
 
 
 Registration (Stored in local storage)
