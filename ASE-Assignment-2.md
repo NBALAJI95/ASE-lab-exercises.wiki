@@ -11,26 +11,18 @@ WIRE FRAMES
 
 Registration (Stored in local storage)
 
+![Before Register](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/Before%20Register.jpg)
 
-[Before register](https://drive.google.com/open?id=0B3soYL7hhn_XZzBJUXEtbGdKcGs)
-
-
-[After Register](https://drive.google.com/open?id=0B3soYL7hhn_XekNFVDYyQzhBVU0)
-
+![After Register](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/After%20Register.jpg)
 
 Maps and weather
 
+![Direction](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/HOME_DIR.jpg)
 
-[Direction with auto complete](https://drive.google.com/open?id=0B3soYL7hhn_XYkdQNFNFYUlHX3c)
+![autocomplete](https://drive.google.com/file/d/0B3soYL7hhn_XY2ExalpNMlFGNVU/view)
 
-
-[Autocomplete](https://drive.google.com/open?id=0B3soYL7hhn_XY2ExalpNMlFGNVU)
-
-
-[Weather](https://drive.google.com/open?id=0B3soYL7hhn_XRHh4MGwyM1NkN00)
-
+![weather](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/HOME%20PAGE.jpg)
 
 JS Lint
 
-
-[JS Lint](https://drive.google.com/open?id=0B3soYL7hhn_XbHNxSi1iaEg2TUE)
+![jslint](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/JSLINT.jpg)
