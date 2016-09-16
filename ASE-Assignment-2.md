@@ -19,7 +19,7 @@ Maps and weather
 
 ![Direction](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/HOME_DIR.jpg)
 
-![autocomplete](https://drive.google.com/file/d/0B3soYL7hhn_XY2ExalpNMlFGNVU/view)
+![autocomplete](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/AUTOCOMPLETE.jpg)
 
 ![weather](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment2/Documentation/HOME%20PAGE.jpg)
 
