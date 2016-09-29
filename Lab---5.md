@@ -23,9 +23,13 @@ OMDB
 
 ![search result 2](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/14522437_1157569914320201_58608134_o.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/14466485_1157569960986863_1705334998_o.png
-
 ![result of search](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/14466485_1157569960986863_1705334998_o.png)
 
 ![search result 3](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/14522535_1157569990986860_1787631977_o.png)
 
+Wire frame pdf links below:
+[https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/LoginPage.pdf](log in)
+
+[https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/Register.pdf](register)
+
+[https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment-5/documentation/Home.pdf](home)
