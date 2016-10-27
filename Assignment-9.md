@@ -4,8 +4,11 @@ Create a Private REST service that is Mashup of at least two public REST service
 
 Public REST APIs Used:
 OMDB
+
 NYTIMES API
+
 YANDEX TRANSLATE
+
 
 ![OMDB](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment%209/documentation/omdbapi.png)
 ![NYTimes](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment%209/documentation/nytimesapi.png)
