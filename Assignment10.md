@@ -1,25 +1,25 @@
 # REST services for CRUD operation in MongoDB
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/index%20page.png
+![1](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/index%20page.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg.png
+![2](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg2.png
+![3](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg2.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg3.png
+![4](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/reg3.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/login.png
+![5](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/login.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/home.png
+![6](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/home.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/del.png
+![7](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/del.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/del2.png
+![8](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/del2.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update.png
+![9](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update2.png
+![10](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update2.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update3.png
+![11](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/update3.png)
 
-https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/aws.png
+![12](https://github.com/NBALAJI95/ASE-lab-exercises/blob/master/assignment10/Documentation/aws.png)
